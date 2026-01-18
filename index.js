@@ -51,11 +51,17 @@ function threepointer(team) {
     team.scoreDisplayEl.textContent = team.score
 }
 
-function reset(team) {
+function save(team) {
     team.lastScore = team.score
     team.prevScoreDisplayEl.textContent += team.lastScore + " - "
     team.score = 0
     team.scoreDisplayEl.textContent = 0
+}
+
+function reset(team) {
+    team.score = 0
+    team.scoreDisplayEl.textContent = 0
+    team.prevScoreDisplayEl.textContent = "Previous scores: " 
 }
 
 

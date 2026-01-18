@@ -77,3 +77,7 @@ button {
 .test-btn {
     background: rgb(180, 163, 8);
 }
+
+.save-btn {
+    background: rgb(3, 148, 32)
+}
