@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="scorebox">
+                <h1>Points Team A:</h1>
+                <h2 id="count-elA">0</h2>
+                <div class="button-row">
+                    <button class="increment-btn" id="increment-btnA" onclick="increment(teamA)">+</button>
+                    <button class="decrement-btn" id="decrement-btnA" onclick="decrement(teamA)">-</button>
+                </div>
+
+                <div class="button-row">
+                    <button class="twopointer-btn" id="twopointer-btnA" onclick="twopointer(teamA)">2-Pointer</button>
+                    <button class="threepointer-btn" id="threepointer-btnA" onclick="threepointer(teamA)">3-Pointer</button>
+                </div>
+                <div class="button-row">
+                    <button class="reset-btn" id="reset-btnA" onclick="reset(teamA)">RESET</button>
+                </div> 
+                <p id="previous-scoresA">Previous scores: </p>
+            </div>
+            
+            <div class="scorebox">
+                <h1>Points Team B:</h1>
+                <h2 id="count-elB">0</h2>
+
+                <div class="button-row">
+                    <button class="increment-btn" id="increment-btnB" onclick="increment(teamB)">+</button>
+                    <button class="decrement-btn" id="decrement-btnB" onclick="decrement(teamB)">-</button>
+                </div>
+
+                <div class="button-row">
+                    <button class="twopointer-btn" id="twopointer-btnB" onclick="twopointer(teamB)">2-Pointer</button>
+                    <button class="threepointer-btn" id="threepointer-btnB" onclick="threepointer(teamB)">3-Pointer</button>
+                </div>
+                <div class="button-row">
+                    <button class="reset-btn" id="reset-btnB" onclick="reset(teamB)">RESET</button>
+                </div> 
+                <p id="previous-scoresB">Previous scores: </p>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
+
+
+<!-- <html>
+    <head>
+    </head>
+    <body>
+        <p id="welcome-el"></p>
+        <script src="index.js"></script>
+    </body>
+</html> -->
