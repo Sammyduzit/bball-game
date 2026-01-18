@@ -17,6 +17,7 @@
 
 
 let teamA = {
+    name: "Team A",
     score: 0,
     scoreDisplayEl: document.getElementById("count-elA"),
     lastScore: 0,
@@ -24,6 +25,7 @@ let teamA = {
 }
 
 let teamB = {
+    name: "Team B",
     score: 0,
     scoreDisplayEl: document.getElementById("count-elB"),
     lastScore: 0,
@@ -54,6 +56,7 @@ function threepointer(team) {
 function save(team) {
     team.lastScore = team.score
     team.prevScoreDisplayEl.textContent += team.lastScore + " - "
+    console.log("saved score: " + team.name + " - " + team.lastScore + " Points")
     team.score = 0
     team.scoreDisplayEl.textContent = 0
 }
@@ -61,7 +64,7 @@ function save(team) {
 function reset(team) {
     team.score = 0
     team.scoreDisplayEl.textContent = 0
-    team.prevScoreDisplayEl.textContent = "Previous scores: " 
+    team.prevScoreDisplayEl.textContent = "Previous scores:  " 
 }
 
 
